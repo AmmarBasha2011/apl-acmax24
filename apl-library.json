@@ -1,0 +1,20 @@
+{
+  "name": "acmax24",
+  "package": "acmax24",
+  "version": "1.0.0",
+  "title": "مكتبة acmax24 للغة APL",
+  "description": "مكتبة acmax24 للغة APL. كلمات عربية للغة APL تلف حزمة acmax24.",
+  "entry": "acmax24_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "acmax24"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "acmax24"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-acmax24"
+}
