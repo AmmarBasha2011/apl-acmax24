@@ -1,3 +1,5 @@
+Last updated: 2026-12-24
+
 # مكتبة acmax24 للغة APL
 
 مكتبة acmax24 للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `acmax24`.
